@@ -1,0 +1,31 @@
+# Personal memory entries — never commit these
+memory/*.md
+!memory/MEMORY.md
+!memory/MEMORY.example.md
+!memory/*.example.md
+
+# Local Claude state
+.claude/settings.local.json
+.claude/projects/
+.claude/sessions/
+.claude/file-history/
+.claude/shell-snapshots/
+.claude/telemetry/
+.claude/cache/
+.claude/paste-cache/
+.claude/session-env/
+.claude/history.jsonl
+.claude/*.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+
+# Env files (in case anyone drops one in)
+.env
+.env.*
+*.env
